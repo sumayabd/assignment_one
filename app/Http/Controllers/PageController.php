@@ -1,6 +1,8 @@
 <?php
 
 namespace App\Http\Controllers;
+
+use App\Http\Requests\StoreFormRequest;
 use Illuminate\Http\Request;
 
 class PageController extends Controller
@@ -14,6 +16,7 @@ class PageController extends Controller
     }
 
     public function submitContact(Request $request){
+    
         $request->validate([
             'name'    => 'required|string|max:255',
             'email'   => 'required|email',
@@ -26,13 +29,15 @@ class PageController extends Controller
         return view('frontend.pages.register');
     }
 
-    public function submitRegister(Request $request){
-        $request->validate([
-            'first_name' => 'required|string|max:255',
-            'last_name'  => 'required|string|max:255',
-            'email'      => 'required|email|unique:users',
-            'password'   => 'required|min:6',
-        ]);
+    public function submitRegister(StoreFormRequest $request){
+        // $request->validate([
+        //     // 'first_name' => 'required|string|max:255',
+        //     // 'last_name'  => 'required|string|max:255',
+        //     // 'email'      => 'required|email|unique:users',
+        //     // 'password'   => 'required|min:6',
+        // ]);
+
+        $request->validated();
 
         return redirect()->route('home')->with('success', 'Registration successful!');
     }

@@ -14,7 +14,7 @@ Route::post('/submit-register', [PageController::class, 'submitRegister'])->name
 
 
 
-
+https://www.google.com/search?q=google&oq=google&gs_lcrp=EgZjaHJvbWUyDwgAEEUYORiDARixAxiABDINCAEQABiDARixAxiABDIKCAIQABixAxiABDIGCAMQRRg8MgYIBBBFGEEyBggFEEUYPDIGCAYQBRhAMgYIBxBFGDzSAQgyMjk4ajBqN6gCCLACAfEF-bTK9tcTlyk&sourceid=chrome&ie=UTF-8
 
 
 
