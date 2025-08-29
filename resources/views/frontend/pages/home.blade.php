@@ -2,7 +2,7 @@
 @section('content')
   <!-- Hero Section -->
   <section class="text-center py-16 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
-      <h2 class="text-4xl font-bold">Hi, I'm Your Name</h2>
+      <h2 class="text-4xl font-bold">Hi, I'm Sumaya Islam</h2>
       <p class="mt-4 text-lg">A Passionate Web Developer</p>
       <a href="#contact" class="mt-6 inline-block bg-white text-blue-600 px-6 py-2 rounded-lg shadow hover:bg-gray-200">Hire Me</a>
   </section>
@@ -49,7 +49,7 @@
         <h4 class="font-bold">Project 3</h4>
         <p class="text-gray-600">Short description about this project.</p>
       </div>
-
+      
     </div>
   </section>
 @endsection
